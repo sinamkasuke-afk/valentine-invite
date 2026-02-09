@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invitation</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="stage">
+
+    <div class="vignette"></div>
+    <div class="grain"></div>
+
+    <!-- ======================
+         MAIN / MAILBOX POSTER
+         ====================== -->
+    <section id="poster" class="poster" aria-hidden="false">
+      <div class="sparkles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="poster-inner">
+        <div class="slot" aria-hidden="true"></div>
+        <h1 class="letters-title">LETTERS</h1>
+
+        <p class="hint">Tap the invitation to open.</p>
+
+        <!-- ✅ Envelope (NOW VISIBLE) -->
+        <button id="envelopeBtn" class="envelope from-slot" aria-label="Open letter invitation">
+          <div class="env-shadow" aria-hidden="true"></div>
+
+          <div class="env-wrap">
+            <div class="env-back"></div>
+
+            <div class="env-flap">
+              <div class="env-hearts"></div>
+            </div>
+
+            <div class="env-front">
+              <div class="env-shine" aria-hidden="true"></div>
+
+              <div class="env-address">
+                <div class="env-row"><span class="env-label">To:</span> <span class="env-value">Sheriee</span></div>
+                <div class="env-row"><span class="env-label">From:</span> <span class="env-value">Anton</span></div>
+              </div>
+
+              <div class="env-lines" aria-hidden="true">
+                <div class="line"></div>
+                <div class="line short"></div>
+                <div class="line"></div>
+              </div>
+
+              <div class="stamps" aria-hidden="true">
+                <div class="stamp"></div>
+                <div class="stamp"></div>
+              </div>
+
+              <div class="postmark" aria-hidden="true">
+                <div class="heart"></div>
+                <div class="waves"></div>
+              </div>
+
+            </div>
+          </div>
+        </button>
+
+        <div class="caption">
+         ❤️✨
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================
+         LETTER SCENE
+         ====================== -->
+    <section id="letterScene" class="letterScene" aria-hidden="true">
+      <div class="sceneTopGlow"></div>
+      <button id="closeLetter" class="sceneClose" aria-label="Close letter">×</button>
+
+      <div class="sceneWrap">
+        <div class="scenePaperWrap">
+
+          <article class="bigLetter" role="dialog" aria-label="Love letter">
+            <div class="bigLetterInner">
+              <div class="bigDear">To, Sheriee,</div>
+
+              <div class="bigBody">
+                <p>Hi, Love sorry kung late. i'm so glad dahil nakilala kita and thank you for being such an amazing person. You make my life so much brighter and I cherish every moment we spend together.</p>
+                <p>No matter what the future holds, I know it’ll be beautiful as long as I’m walking into it with you.</p>
+                <p>I want you to know that it would mean a lot to me to spend a Valentin's Day with you.</p>
+                <p> I just want to ask you one thing.</p>
+                <p style="margin-top:14px;">With all my love,</p>
+              </div>
+
+              <div class="bigSign">
+                <div class="kissStamp" aria-hidden="true"></div>
+                <div class="signText">Anton &lt;3</div>
+              </div>
+            </div>
+          </article>
+
+          <button id="ticketTab" class="ticketTab" aria-label="Open love ticket">
+            <div class="ticketBar"></div>
+            <div class="ticketText">LOVE TICKET</div>
+            <div class="ticketHint">TAP</div>
+          </button>
+
+        </div>
+      </div>
+
+      <div class="sceneHint">Tap the ticket to continue 💌</div>
+    </section>
+
+    <!-- ======================
+         TICKET SCENE
+         ====================== -->
+    <section id="ticketScene" class="ticketScene" aria-hidden="true">
+      <div class="ticketSceneGlow"></div>
+      <button id="closeTicket" class="sceneClose" aria-label="Close ticket">×</button>
+
+      <div class="ticketStage">
+        <div class="bigTicket" role="dialog" aria-label="Valentine ticket">
+          <div class="ticketBow" aria-hidden="true"></div>
+
+          <div class="ticketMain">
+            <div class="miniHearts" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <h2 class="ticketTitle handwriting">Will you be my Valentine?</h2>
+
+            <div id="choices" class="choices">
+              <button id="yesBtn" class="choice yes" type="button">YES</button>
+              <button id="noBtn" class="choice no" type="button">
+                <span class="noText">NO</span>
+                <span class="crossLine"></span>
+                <span class="crossLine two"></span>
+              </button>
+            </div>
+
+            <div id="acceptedMsg" class="accepted">✅ YAY! It’s a YES 💕</div>
+
+<!-- ✅ Heart button hidden until YES -->
+<button id="afterYesHeart" class="afterYesHeart" type="button" hidden>
+
+  <!-- YOUR PNG HEART -->
+  <img
+    src="./assets/heart.png"
+    class="heartImg"
+    alt="Heart"
+    aria-hidden="true"
+  >
+
+  <span class="afterHeartLabel">Tap the heart</span>
+
+</button>
+
+            <div class="ticketFooter">Happy Valentine’s 💌</div>
+          </div>
+
+          <aside class="ticketStub" aria-hidden="true">
+            <div class="stubNotch top"></div>
+            <div class="stubNotch bottom"></div>
+            <div class="stubDots"></div>
+            <div class="barcode"></div>
+            <div class="stubDate">02•14</div>
+          </aside>
+        </div>
+
+        <div id="ticketNote" class="ticketNote">
+          You have no other choice but to say yes… 😁
+        </div>
+      </div>
+    </section>
+
+<!-- ======================
+     FINAL SCENE
+     ====================== -->
+<section id="finalScene" class="finalScene" aria-hidden="true">
+  <div class="finalGlow"></div>
+  <button id="closeFinal" class="sceneClose" aria-label="Close final">×</button>
+
+  <div class="finalWrap">
+    <div class="finalCard">
+
+      <!-- 🌸 RIGHT SIDE BOUQUETS -->
+      <img src="./assets/bouquet.png" class="bouquetSide right1" alt="Bouquet">
+      <img src="./assets/bouquet.png" class="bouquetSide right2" alt="Bouquet">
+
+<!-- LEFT PHOTO -->
+<img src="./assets/my_left.jpg" class="cornerImg leftPhoto" alt="Left photo">
+
+<!-- RIGHT PHOTO (lower + bigger) -->
+<img src="./assets/my_right.jpg" class="cornerImg rightPhoto" alt="Right photo">
+
+      <div class="finalTop">
+        <div class="finalTitle handwriting">
+          Yay! Thank you for saying YES &lt;3
+        </div>
+
+        <div class="finalSub">
+          I’m looking forward to every second of this Valentine’s Day with you.
+          You make my life so meaningful and i am so lucky to have you as my valentine this year.
+          I LOVE YOU SO MUCH, SHERIEE! 💗
+          I can't wait to continue loving you for the rest of my life.
+           Advance Happy Valentine's Day! 🌹
+        
+        </div>
+      </div>
+
+      <div class="finalMid">
+        <div class="stampRow" aria-hidden="true">
+          <div class="miniStamp"><span>💗</span></div>
+          <div class="miniStamp"><span>🌸</span></div>
+          <div class="miniStamp"><span>💗</span></div>
+        </div>
+
+        <div class="finalCenter">
+          <div class="mailboxScene" aria-hidden="true">
+            <div class="mailboxBody"></div>
+            <div class="mailboxDoor"></div>
+            <div class="mailboxFlag"></div>
+          </div>
+
+          <div class="pinkEnvelope" aria-hidden="true">
+            <div class="pinkEnvBack"></div>
+            <div class="pinkEnvFlap"></div>
+            <div class="pinkEnvPaper handwriting">
+              Happy Valentine’s Day,<br/>My Love
+            </div>
+          </div>
+
+          <div class="bouquet" aria-hidden="true">
+            <div class="wrap"></div>
+            <div class="flowers">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="bow"></div>
+          </div>
+        </div>
+
+        <div class="finalLittleNote handwriting">
+          P.S. I hope you like the invitation! I had so much fun making it for you. 💌
+        </div>
+      </div>
+
+      <div class="finalBottom">
+        <div class="finalFooter">Happy Valentine’s 💌</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<img src="./assets/my_right.jpg"
+     class="cornerImg topRight"
+     style="width:200px;">
+    <!-- ✅ Heart rain overlay (across all scenes) -->
+    <div id="heartRain" class="heartRain" aria-hidden="true"></div>
+    <div id="petalRain" class="petalRain" aria-hidden="true"></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+<audio id="bgMusic" autoplay loop>
+  <source src="./assets/music.mp3" type="audio/mpeg">
+</audio>
+</html>
+<button id="muteBtn" class="muteBtn">🔊</button>
